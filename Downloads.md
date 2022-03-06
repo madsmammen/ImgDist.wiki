@@ -1,3 +1,6 @@
 # Downloads
 
 Latest version: [Latest](https://github.com/madsmammen/ImgDist/blob/main/Windows/ImgDist.exe)
+Some more <a id="raw-url" href="https://raw.githubusercontent.com/github-username/project/master/filename">Download FILE</a>
+
+[hello-2.10-1.el8.rpm](https://github.com/joergklein/packages/raw/master/centos/8/x86_64/rpms/hello-2.10-1.el8.x86_64.rpm)
